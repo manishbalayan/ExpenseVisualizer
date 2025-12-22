@@ -35,7 +35,6 @@ const TransactionForm = ({ onAdd }) => {
 
         onAdd(newTransaction);
 
-        // Reset form
         setTitle('');
         setAmount('');
         setDate('');
