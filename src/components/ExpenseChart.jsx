@@ -31,7 +31,7 @@ const ExpenseChart = ({ transactions }) => {
   return (
     <div className="card" style={{ height: '400px', display: 'flex', flexDirection: 'column' }}>
       <h3 style={{ marginBottom: '1rem', color: 'var(--color-primary)' }}>Spending Breakdown</h3>
-      <div style={{ flex: 1, minHeight: 0 }}> {/* Responsive container needs parent with height */}
+      <div style={{ flex: 1, minHeight: 0 }}> 
         <ResponsiveContainer width="100%" height="100%">
           <PieChart>
             <Pie
